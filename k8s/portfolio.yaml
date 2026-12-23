@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: gacarneirojrx/portfolio:93de00003e9cb1c7451e687cbd46aa730554daff
+          image: gacarneirojrx/portfolio:eb0db13ed2847f62b271c241d6ea5b9e931ff382
           imagePullPolicy: Always
           ports:
             - containerPort: 80
