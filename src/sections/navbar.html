@@ -10,9 +10,129 @@
       </a>
 
       <!-- Desktop Navigation Links -->
-      <nav>
+      <nav aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-dropdown" id="live-sites-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-link-button nav-dropdown-trigger"
+              id="live-sites-trigger"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="live-sites-menu"
+            >
+              <span class="nav-live-dot" aria-hidden="true"></span>
+              <span>Live Sites</span>
+              <svg class="nav-chevron" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+
+            <div class="nav-dropdown-menu" id="live-sites-menu" role="region" aria-label="Production web applications hosted on this VM">
+              <div class="nav-dropdown-panel">
+                <div class="nav-dropdown-header">
+                  <div class="nav-dropdown-title">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span>Production Sites · K3s VM</span>
+                  </div>
+                  <span class="nav-dropdown-count">7 live apps</span>
+                </div>
+
+                <ul class="nav-dropdown-list">
+                  <li>
+                    <a href="https://findjobs.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="nav-site-item">
+                      <div class="nav-site-item-top">
+                        <span class="nav-site-name">DevATS (FindJobs)</span>
+                        <svg class="nav-site-arrow" width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                      </div>
+                      <span class="nav-site-desc">Multi-ATS IT job board &amp; ingestion engine</span>
+                      <span class="nav-site-host">findjobs.gabrielcjr.website</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://atsproof.website" target="_blank" rel="noopener noreferrer" class="nav-site-item">
+                      <div class="nav-site-item-top">
+                        <span class="nav-site-name">ATS MatchProof</span>
+                        <svg class="nav-site-arrow" width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                      </div>
+                      <span class="nav-site-desc">Dual-engine AI resume &amp; ATS simulator</span>
+                      <span class="nav-site-host">atsproof.website</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://amae.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="nav-site-item">
+                      <div class="nav-site-item-top">
+                        <span class="nav-site-name">AMAE</span>
+                        <svg class="nav-site-arrow" width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                      </div>
+                      <span class="nav-site-desc">Missionary financial ledger &amp; operations</span>
+                      <span class="nav-site-host">amae.gabrielcjr.website</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://leiloes.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="nav-site-item">
+                      <div class="nav-site-item-top">
+                        <span class="nav-site-name">Leilões Judiciais</span>
+                        <svg class="nav-site-arrow" width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                      </div>
+                      <span class="nav-site-desc">National real estate auctions aggregator (27 UFs)</span>
+                      <span class="nav-site-host">leiloes.gabrielcjr.website</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://ccomunitaria.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="nav-site-item">
+                      <div class="nav-site-item-top">
+                        <span class="nav-site-name">Conexão Comunitária</span>
+                        <svg class="nav-site-arrow" width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                      </div>
+                      <span class="nav-site-desc">Community food security platform</span>
+                      <span class="nav-site-host">ccomunitaria.gabrielcjr.website</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://mapadegcs.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="nav-site-item">
+                      <div class="nav-site-item-top">
+                        <span class="nav-site-name">Mapa de GCs</span>
+                        <svg class="nav-site-arrow" width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                      </div>
+                      <span class="nav-site-desc">Interactive community groups map</span>
+                      <span class="nav-site-host">mapadegcs.gabrielcjr.website</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://concursos.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="nav-site-item">
+                      <div class="nav-site-item-top">
+                        <span class="nav-site-name">Concursos TI</span>
+                        <svg class="nav-site-arrow" width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
+                        </svg>
+                      </div>
+                      <span class="nav-site-desc">IT public exams, notices &amp; question bank</span>
+                      <span class="nav-site-host">concursos.gabrielcjr.website</span>
+                    </a>
+                  </li>
+                </ul>
+
+                <div class="nav-dropdown-footer">
+                  <span>Current: <code>gabrielcjr.website</code></span>
+                  <span>Host Nginx TLS · K3s Cluster</span>
+                </div>
+              </div>
+            </div>
+          </li>
           <li><a href="#experience" class="nav-link">Experience</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#principles" class="nav-link">About</a></li>
@@ -44,6 +164,30 @@
   <div class="mobile-drawer" id="mobile-drawer">
     <ul class="mobile-nav-links">
       <li><a href="#projects" class="mobile-nav-link">Featured Projects</a></li>
+      <li>
+        <details class="mobile-sites-details">
+          <summary class="mobile-nav-link mobile-sites-summary">
+            <span class="mobile-sites-summary-label">
+              <span class="nav-live-dot" aria-hidden="true"></span>
+              <span>Live Sites (7)</span>
+            </span>
+            <svg class="mobile-sites-chevron" width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </summary>
+          <div class="mobile-sites-groups">
+            <ul class="mobile-sites-list">
+              <li><a href="https://findjobs.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="mobile-site-link"><span>DevATS (FindJobs)</span><small>findjobs.gabrielcjr.website</small></a></li>
+              <li><a href="https://atsproof.website" target="_blank" rel="noopener noreferrer" class="mobile-site-link"><span>ATS MatchProof</span><small>atsproof.website</small></a></li>
+              <li><a href="https://amae.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="mobile-site-link"><span>AMAE</span><small>amae.gabrielcjr.website</small></a></li>
+              <li><a href="https://leiloes.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="mobile-site-link"><span>Leilões Judiciais</span><small>leiloes.gabrielcjr.website</small></a></li>
+              <li><a href="https://ccomunitaria.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="mobile-site-link"><span>Conexão Comunitária</span><small>ccomunitaria.gabrielcjr.website</small></a></li>
+              <li><a href="https://mapadegcs.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="mobile-site-link"><span>Mapa de GCs</span><small>mapadegcs.gabrielcjr.website</small></a></li>
+              <li><a href="https://concursos.gabrielcjr.website" target="_blank" rel="noopener noreferrer" class="mobile-site-link"><span>Concursos TI</span><small>concursos.gabrielcjr.website</small></a></li>
+            </ul>
+          </div>
+        </details>
+      </li>
       <li><a href="#experience" class="mobile-nav-link">Experience Timeline</a></li>
       <li><a href="#skills" class="mobile-nav-link">Skills &amp; Stack</a></li>
       <li><a href="#principles" class="mobile-nav-link">About &amp; Principles</a></li>

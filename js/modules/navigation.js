@@ -6,7 +6,7 @@
 export function initNavbar() {
   const toggle = document.getElementById('mobile-menu-toggle');
   const drawer = document.getElementById('mobile-drawer');
-  const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
+  const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-link, .mobile-site-link');
 
   if (toggle && drawer) {
     toggle.addEventListener('click', () => {
@@ -16,8 +16,59 @@ export function initNavbar() {
     // Close drawer when clicking a mobile link
     navLinks.forEach(link => {
       link.addEventListener('click', () => {
-        drawer.classList.remove('active');
+        if (!link.classList.contains('nav-dropdown-trigger')) {
+          drawer.classList.remove('active');
+        }
       });
+    });
+  }
+
+  // Live Sites Dropdown (hover + click/keyboard accessibility)
+  const dropdown = document.getElementById('live-sites-dropdown');
+  const trigger = document.getElementById('live-sites-trigger');
+
+  if (dropdown && trigger) {
+    const setExpanded = (isOpen) => {
+      trigger.setAttribute('aria-expanded', String(isOpen));
+    };
+
+    const closeDropdown = () => {
+      dropdown.classList.remove('is-open');
+      setExpanded(false);
+    };
+
+    dropdown.addEventListener('mouseenter', () => setExpanded(true));
+    dropdown.addEventListener('mouseleave', () => {
+      if (!dropdown.classList.contains('is-open')) {
+        setExpanded(false);
+      }
+    });
+
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !dropdown.classList.contains('is-open');
+      dropdown.classList.toggle('is-open', willOpen);
+      setExpanded(willOpen);
+    });
+
+    dropdown.querySelectorAll('.nav-site-item').forEach(item => {
+      item.addEventListener('click', () => {
+        item.blur();
+        closeDropdown();
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!dropdown.contains(e.target)) {
+        closeDropdown();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && (dropdown.classList.contains('is-open') || dropdown.contains(document.activeElement))) {
+        closeDropdown();
+        trigger.focus();
+      }
     });
   }
 
